@@ -1,0 +1,8 @@
+data:
+  raw: "data/raw/crime_data.csv"
+  cleaned: "outputs/cleaned.csv"
+
+outputs:
+  predictions: "outputs/predictions.csv"
+  metrics: "outputs/metrics.csv"
+  feature_importances: "outputs/feature_importances.csv"
